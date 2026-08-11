@@ -1,0 +1,6 @@
+@FoodOrderingAPI_HostAddress = http://localhost:5100
+
+GET {{FoodOrderingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

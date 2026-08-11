@@ -1,0 +1,26 @@
+## .NET build output — regenerated automatically, never edit or commit
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+out/
+
+## Visual Studio / Rider / VS Code local settings — machine-specific, not shared
+.vs/
+.vscode/
+*.user
+*.suo
+.idea/
+
+## Logs and temp files
+*.log
+*.tmp
+
+## Secrets — real passwords/connection strings should never be committed
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.pem
+
+## OS junk files
+.DS_Store
+Thumbs.db
